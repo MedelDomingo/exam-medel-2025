@@ -7,8 +7,69 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Welcome to my website!</h1>
-    <p>This is a basic paragraph.</p>
+    <!-- Centering Divs -->
+    <div class="div-inside-wrapper">
+      <div class="inner-div__wrapper">Hello World!</div>
+    </div>
+
+    <!-- Badge Section -->
+    <div class="badge-wrapper">
+      <div id="notif-wrapper">1</div>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav class="nav-wrapper">
+      <div class="menu-wrapper">
+        <ul>
+          <li class="comp-details">
+            <span class="logo-wrapper"></span>
+            <div class="company-logo">Enrlich IT Services</div>
+          </li>
+          <li>Home</li>
+          <li>Foo</li>
+          <li>Bar</li>
+        </ul>
+      </div>
+      <div class="info-wrapper">
+        <div class="name">Hi, Bastian</div>
+        <span class="profile-pic"></span>
+      </div>
+    </nav>
+
+    <!-- Form Section -->
+    <form id="form-sec">
+      <input
+        type="text"
+        id="fname"
+        name="fname"
+        value=""
+        placeholder="First Name"
+      />
+      <input
+        type="text"
+        id="lname"
+        name="lname"
+        value=""
+        placeholder="Last Name"
+      />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        value=""
+        placeholder="Email"
+      />
+      <input type="password" id="password" name="pass" placeholder="Password" />
+      <input
+        type="password"
+        id="confirm-password"
+        name="confirm-pass"
+        placeholder="Confirm pasword"
+      />
+      <input type="submit" value="Submit" id="form-submit" />
+    </form>
+    <span id="passwordMatchMessage"></span>
+    <form action=""></form>
     <script src="index.js"></script>
   </body>
 </html>
